@@ -40,3 +40,18 @@ Les sorties de l'exercice 1 s'affichent à l'exécution du notebook une fois le 
 ## Étudiant
 
 Mohamed Alami Hassani
+
+
+## Démonstration
+
+[Ouvrir le notebook avec les résultats et les graphiques](./architecture_transformer.ipynb)
+
+Les trois modèles reçoivent **10 valeurs successives de sin(x)** et prédisent la suivante. La valeur réelle de l’exemple est **−0,3639**.
+
+| Modèle | Valeur prédite | Erreur de test |
+| --- | --- | --- |
+| RNN | −0,3601 | 0,000028 |
+| LSTM | −0,3622 | 0,000003 |
+| Transformer | −0,3662 | 0,000006 |
+
+Après avoir montré une courbe de prédiction, comparer les exemples de **GPT-2**, qui complète un texte, et de **BERT**, qui propose « capitale » pour le mot masqué dans « Rabat est la [MASK] Maroc » avec un score de **42,90 %**.
